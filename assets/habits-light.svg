@@ -3,21 +3,21 @@
 <text x="0" y="52" fill="#666666" font-size="13" font-weight="400" text-anchor="start">longest streak, no day off</text>
 <text x="267" y="30" fill="#191919" font-size="28" font-weight="600" text-anchor="start">326</text>
 <text x="267" y="52" fill="#666666" font-size="13" font-weight="400" text-anchor="start">busiest day, 24 Dec 2026</text>
-<text x="533" y="30" fill="#191919" font-size="28" font-weight="600" text-anchor="start">23</text>
+<text x="533" y="30" fill="#191919" font-size="28" font-weight="600" text-anchor="start">24</text>
 <text x="533" y="52" fill="#666666" font-size="13" font-weight="400" text-anchor="start">contributions a day in 2026</text>
 <text x="0" y="98" fill="#191919" font-size="14" font-weight="600" text-anchor="start">By weekday</text>
 <text x="0" y="117" fill="#666666" font-size="12" font-weight="400" text-anchor="start">Share of all contributions since 2018.</text>
 <path d="M8.6 262 V191.8 Q8.6 187.8 12.6 187.8 H34.6 Q38.6 187.8 38.6 191.8 V262 Z" fill="#257de0"/>
 <text x="23.6" y="181.8" fill="#191919" font-size="11" font-weight="400" text-anchor="middle">14 %</text>
 <text x="23.6" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">Mon</text>
-<path d="M55.7 262 V173.8 Q55.7 169.8 59.7 169.8 H81.7 Q85.7 169.8 85.7 173.8 V262 Z" fill="#257de0"/>
-<text x="70.7" y="163.8" fill="#191919" font-size="11" font-weight="400" text-anchor="middle">17 %</text>
+<path d="M55.7 262 V168.0 Q55.7 164.0 59.7 164.0 H81.7 Q85.7 164.0 85.7 168.0 V262 Z" fill="#257de0"/>
+<text x="70.7" y="158.0" fill="#191919" font-size="11" font-weight="400" text-anchor="middle">18 %</text>
 <text x="70.7" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">Tue</text>
 <path d="M102.9 262 V191.7 Q102.9 187.7 106.9 187.7 H128.9 Q132.9 187.7 132.9 191.7 V262 Z" fill="#257de0"/>
 <text x="117.9" y="181.7" fill="#191919" font-size="11" font-weight="400" text-anchor="middle">14 %</text>
 <text x="117.9" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">Wed</text>
 <path d="M150.0 262 V154.0 Q150.0 150.0 154.0 150.0 H176.0 Q180.0 150.0 180.0 154.0 V262 Z" fill="#257de0"/>
-<text x="165.0" y="144.0" fill="#191919" font-size="11" font-weight="400" text-anchor="middle">21 %</text>
+<text x="165.0" y="144.0" fill="#191919" font-size="11" font-weight="400" text-anchor="middle">20 %</text>
 <text x="165.0" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">Thu</text>
 <path d="M197.1 262 V183.2 Q197.1 179.2 201.1 179.2 H223.1 Q227.1 179.2 227.1 183.2 V262 Z" fill="#257de0"/>
 <text x="212.1" y="173.2" fill="#191919" font-size="11" font-weight="400" text-anchor="middle">15 %</text>
@@ -30,36 +30,36 @@
 <text x="306.4" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">Sun</text>
 <line x1="0" x2="330" y1="262" y2="262" stroke="#c2c2c2" stroke-width="1"/>
 <text x="400" y="98" fill="#191919" font-size="14" font-weight="600" text-anchor="start">By hour of the day</text>
-<text x="400" y="117" fill="#666666" font-size="12" font-weight="400" text-anchor="start">6 342 commits in my own repositories, Finnish time.</text>
-<path d="M402.3 262 V225.8 Q402.3 221.8 406.3 221.8 H410.3 Q414.3 221.8 414.3 225.8 V262 Z" fill="#257de0"/>
+<text x="400" y="117" fill="#666666" font-size="12" font-weight="400" text-anchor="start">6 431 commits in my own repositories, Finnish time.</text>
+<path d="M402.3 262 V226.6 Q402.3 222.6 406.3 222.6 H410.3 Q414.3 222.6 414.3 226.6 V262 Z" fill="#257de0"/>
 <text x="408.3" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">00</text>
-<path d="M419.0 262 V250.4 Q419.0 246.4 423.0 246.4 H427.0 Q431.0 246.4 431.0 250.4 V262 Z" fill="#257de0"/>
-<path d="M435.7 262 V253.1 Q435.7 249.1 439.7 249.1 H443.7 Q447.7 249.1 447.7 253.1 V262 Z" fill="#257de0"/>
+<path d="M419.0 262 V250.8 Q419.0 246.8 423.0 246.8 H427.0 Q431.0 246.8 431.0 250.8 V262 Z" fill="#257de0"/>
+<path d="M435.7 262 V253.4 Q435.7 249.4 439.7 249.4 H443.7 Q447.7 249.4 447.7 253.4 V262 Z" fill="#257de0"/>
 <path d="M452.3 262 V261.9 Q452.3 257.9 456.3 257.9 H460.3 Q464.3 257.9 464.3 261.9 V262 Z" fill="#257de0"/>
-<path d="M469.0 262 V261.0 Q469.0 257.0 473.0 257.0 H477.0 Q481.0 257.0 481.0 261.0 V262 Z" fill="#257de0"/>
-<path d="M485.7 262 V262.0 Q485.7 258.3 489.4 258.3 H493.9 Q497.7 258.3 497.7 262.0 V262 Z" fill="#257de0"/>
-<path d="M502.3 262 V262.0 Q502.3 258.7 505.7 258.7 H511.0 Q514.3 258.7 514.3 262.0 V262 Z" fill="#257de0"/>
+<path d="M469.0 262 V261.1 Q469.0 257.1 473.0 257.1 H477.0 Q481.0 257.1 481.0 261.1 V262 Z" fill="#257de0"/>
+<path d="M485.7 262 V262.0 Q485.7 258.3 489.3 258.3 H494.0 Q497.7 258.3 497.7 262.0 V262 Z" fill="#257de0"/>
+<path d="M502.3 262 V262.0 Q502.3 258.8 505.6 258.8 H511.1 Q514.3 258.8 514.3 262.0 V262 Z" fill="#257de0"/>
 <text x="508.3" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">06</text>
-<path d="M519.0 262 V235.5 Q519.0 231.5 523.0 231.5 H527.0 Q531.0 231.5 531.0 235.5 V262 Z" fill="#257de0"/>
-<path d="M535.7 262 V209.8 Q535.7 205.8 539.7 205.8 H543.7 Q547.7 205.8 547.7 209.8 V262 Z" fill="#257de0"/>
-<path d="M552.3 262 V179.5 Q552.3 175.5 556.3 175.5 H560.3 Q564.3 175.5 564.3 179.5 V262 Z" fill="#257de0"/>
-<path d="M569.0 262 V173.9 Q569.0 169.9 573.0 169.9 H577.0 Q581.0 169.9 581.0 173.9 V262 Z" fill="#257de0"/>
+<path d="M519.0 262 V236.2 Q519.0 232.2 523.0 232.2 H527.0 Q531.0 232.2 531.0 236.2 V262 Z" fill="#257de0"/>
+<path d="M535.7 262 V211.0 Q535.7 207.0 539.7 207.0 H543.7 Q547.7 207.0 547.7 211.0 V262 Z" fill="#257de0"/>
+<path d="M552.3 262 V181.4 Q552.3 177.4 556.3 177.4 H560.3 Q564.3 177.4 564.3 181.4 V262 Z" fill="#257de0"/>
+<path d="M569.0 262 V175.9 Q569.0 171.9 573.0 171.9 H577.0 Q581.0 171.9 581.0 175.9 V262 Z" fill="#257de0"/>
 <path d="M585.7 262 V154.0 Q585.7 150.0 589.7 150.0 H593.7 Q597.7 150.0 597.7 154.0 V262 Z" fill="#257de0"/>
 <text x="591.7" y="144.0" fill="#191919" font-size="11" font-weight="400" text-anchor="middle">9 %</text>
-<path d="M602.3 262 V171.8 Q602.3 167.8 606.3 167.8 H610.3 Q614.3 167.8 614.3 171.8 V262 Z" fill="#257de0"/>
+<path d="M602.3 262 V171.4 Q602.3 167.4 606.3 167.4 H610.3 Q614.3 167.4 614.3 171.4 V262 Z" fill="#257de0"/>
 <text x="608.3" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">12</text>
-<path d="M619.0 262 V176.8 Q619.0 172.8 623.0 172.8 H627.0 Q631.0 172.8 631.0 176.8 V262 Z" fill="#257de0"/>
-<path d="M635.7 262 V205.6 Q635.7 201.6 639.7 201.6 H643.7 Q647.7 201.6 647.7 205.6 V262 Z" fill="#257de0"/>
-<path d="M652.3 262 V202.1 Q652.3 198.1 656.3 198.1 H660.3 Q664.3 198.1 664.3 202.1 V262 Z" fill="#257de0"/>
-<path d="M669.0 262 V200.7 Q669.0 196.7 673.0 196.7 H677.0 Q681.0 196.7 681.0 200.7 V262 Z" fill="#257de0"/>
-<path d="M685.7 262 V195.7 Q685.7 191.7 689.7 191.7 H693.7 Q697.7 191.7 697.7 195.7 V262 Z" fill="#257de0"/>
-<path d="M702.3 262 V198.0 Q702.3 194.0 706.3 194.0 H710.3 Q714.3 194.0 714.3 198.0 V262 Z" fill="#257de0"/>
+<path d="M619.0 262 V175.7 Q619.0 171.7 623.0 171.7 H627.0 Q631.0 171.7 631.0 175.7 V262 Z" fill="#257de0"/>
+<path d="M635.7 262 V205.9 Q635.7 201.9 639.7 201.9 H643.7 Q647.7 201.9 647.7 205.9 V262 Z" fill="#257de0"/>
+<path d="M652.3 262 V200.3 Q652.3 196.3 656.3 196.3 H660.3 Q664.3 196.3 664.3 200.3 V262 Z" fill="#257de0"/>
+<path d="M669.0 262 V197.6 Q669.0 193.6 673.0 193.6 H677.0 Q681.0 193.6 681.0 197.6 V262 Z" fill="#257de0"/>
+<path d="M685.7 262 V195.8 Q685.7 191.8 689.7 191.8 H693.7 Q697.7 191.8 697.7 195.8 V262 Z" fill="#257de0"/>
+<path d="M702.3 262 V199.4 Q702.3 195.4 706.3 195.4 H710.3 Q714.3 195.4 714.3 199.4 V262 Z" fill="#257de0"/>
 <text x="708.3" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">18</text>
-<path d="M719.0 262 V200.5 Q719.0 196.5 723.0 196.5 H727.0 Q731.0 196.5 731.0 200.5 V262 Z" fill="#257de0"/>
-<path d="M735.7 262 V205.0 Q735.7 201.0 739.7 201.0 H743.7 Q747.7 201.0 747.7 205.0 V262 Z" fill="#257de0"/>
-<path d="M752.3 262 V199.2 Q752.3 195.2 756.3 195.2 H760.3 Q764.3 195.2 764.3 199.2 V262 Z" fill="#257de0"/>
-<path d="M769.0 262 V184.7 Q769.0 180.7 773.0 180.7 H777.0 Q781.0 180.7 781.0 184.7 V262 Z" fill="#257de0"/>
-<path d="M785.7 262 V198.6 Q785.7 194.6 789.7 194.6 H793.7 Q797.7 194.6 797.7 198.6 V262 Z" fill="#257de0"/>
+<path d="M719.0 262 V201.9 Q719.0 197.9 723.0 197.9 H727.0 Q731.0 197.9 731.0 201.9 V262 Z" fill="#257de0"/>
+<path d="M735.7 262 V206.3 Q735.7 202.3 739.7 202.3 H743.7 Q747.7 202.3 747.7 206.3 V262 Z" fill="#257de0"/>
+<path d="M752.3 262 V200.7 Q752.3 196.7 756.3 196.7 H760.3 Q764.3 196.7 764.3 200.7 V262 Z" fill="#257de0"/>
+<path d="M769.0 262 V186.5 Q769.0 182.5 773.0 182.5 H777.0 Q781.0 182.5 781.0 186.5 V262 Z" fill="#257de0"/>
+<path d="M785.7 262 V200.1 Q785.7 196.1 789.7 196.1 H793.7 Q797.7 196.1 797.7 200.1 V262 Z" fill="#257de0"/>
 <text x="791.7" y="281" fill="#666666" font-size="12" font-weight="400" text-anchor="middle">23</text>
 <line x1="400" x2="800" y1="262" y2="262" stroke="#c2c2c2" stroke-width="1"/>
 </svg>

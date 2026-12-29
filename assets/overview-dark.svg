@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" width="800" height="210" role="img" aria-label="Languages, all time: TypeScript 55 %, HTML 20 %, Python 9 %, JavaScript 7 %, Java 4 %, CSS 2 %, Other 3 %" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" width="800" height="210" role="img" aria-label="Programming languages, all time: Python 56 %, Java 25 %, Lua 11 %, Shell 2 %, C++ 1 %, Rust 1 %, Other 4 %" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
 <text x="0" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">116</text>
 <text x="0" y="52" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">repositories, 42 of them public</text>
-<text x="267" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">10 242</text>
+<text x="267" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">10 352</text>
 <text x="267" y="52" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">contributions since 2018</text>
 <text x="533" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">220</text>
 <text x="533" y="52" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">merged pull requests in other projects</text>
-<text x="0" y="98" fill="#efefef" font-size="14" font-weight="600" text-anchor="start">Languages, all time</text>
-<text x="0" y="117" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="start">Share of code by size across 90 of my repositories, private ones included.</text>
-<rect x="0.0" y="132" width="429.6" height="14" rx="3" fill="#338ced"/>
+<text x="0" y="98" fill="#efefef" font-size="14" font-weight="600" text-anchor="start">Programming languages, all time</text>
+<text x="0" y="117" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="start">Share by code size among the languages shown, across 66 of my repositories, private ones included.</text>
+<rect x="0.0" y="132" width="437.4" height="14" rx="3" fill="#338ced"/>
 <rect x="0" y="167" width="10" height="10" rx="2" fill="#338ced"/>
-<text x="16" y="176" font-size="13" fill="#efefef">TypeScript <tspan fill="#9c9c9c">55 %</tspan></text>
-<rect x="431.6" y="132" width="156.2" height="14" rx="3" fill="#e76624"/>
+<text x="16" y="176" font-size="13" fill="#efefef">Python <tspan fill="#9c9c9c">56 %</tspan></text>
+<rect x="439.4" y="132" width="195.1" height="14" rx="3" fill="#e76624"/>
 <rect x="200" y="167" width="10" height="10" rx="2" fill="#e76624"/>
-<text x="216" y="176" font-size="13" fill="#efefef">HTML <tspan fill="#9c9c9c">20 %</tspan></text>
-<rect x="589.8" y="132" width="72.9" height="14" rx="3" fill="#00a888"/>
+<text x="216" y="176" font-size="13" fill="#efefef">Java <tspan fill="#9c9c9c">25 %</tspan></text>
+<rect x="636.5" y="132" width="88.1" height="14" rx="3" fill="#00a888"/>
 <rect x="400" y="167" width="10" height="10" rx="2" fill="#00a888"/>
-<text x="416" y="176" font-size="13" fill="#efefef">Python <tspan fill="#9c9c9c">9 %</tspan></text>
-<rect x="664.7" y="132" width="54.1" height="14" rx="3" fill="#d28e05"/>
+<text x="416" y="176" font-size="13" fill="#efefef">Lua <tspan fill="#9c9c9c">11 %</tspan></text>
+<rect x="726.6" y="132" width="15.0" height="14" rx="3" fill="#d28e05"/>
 <rect x="600" y="167" width="10" height="10" rx="2" fill="#d28e05"/>
-<text x="616" y="176" font-size="13" fill="#efefef">JavaScript <tspan fill="#9c9c9c">7 %</tspan></text>
-<rect x="720.8" y="132" width="32.6" height="14" rx="3" fill="#e24d8b"/>
+<text x="616" y="176" font-size="13" fill="#efefef">Shell <tspan fill="#9c9c9c">2 %</tspan></text>
+<rect x="743.7" y="132" width="11.1" height="14" rx="3" fill="#e24d8b"/>
 <rect x="0" y="191" width="10" height="10" rx="2" fill="#e24d8b"/>
-<text x="16" y="200" font-size="13" fill="#efefef">Java <tspan fill="#9c9c9c">4 %</tspan></text>
-<rect x="755.4" y="132" width="16.2" height="14" rx="3" fill="#0aac23"/>
+<text x="16" y="200" font-size="13" fill="#efefef">C++ <tspan fill="#9c9c9c">1 %</tspan></text>
+<rect x="756.7" y="132" width="11.0" height="14" rx="3" fill="#0aac23"/>
 <rect x="200" y="191" width="10" height="10" rx="2" fill="#0aac23"/>
-<text x="216" y="200" font-size="13" fill="#efefef">CSS <tspan fill="#9c9c9c">2 %</tspan></text>
-<rect x="773.6" y="132" width="26.4" height="14" rx="3" fill="#6e6e6e"/>
+<text x="216" y="200" font-size="13" fill="#efefef">Rust <tspan fill="#9c9c9c">1 %</tspan></text>
+<rect x="769.7" y="132" width="30.3" height="14" rx="3" fill="#6e6e6e"/>
 <rect x="400" y="191" width="10" height="10" rx="2" fill="#6e6e6e"/>
-<text x="416" y="200" font-size="13" fill="#efefef">Other <tspan fill="#9c9c9c">3 %</tspan></text>
+<text x="416" y="200" font-size="13" fill="#efefef">Other <tspan fill="#9c9c9c">4 %</tspan></text>
 </svg>

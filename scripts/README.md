@@ -36,6 +36,7 @@ organisations' private repositories.
 - Contributions come from GitHub's contribution calendar: commits, pull requests,
   issues and reviews, private work included.
 - Languages are GitHub's own per-repository language sizes, summed over my own
-  repositories, forks left out.
+  repositories, forks left out, for the languages the script is set to count
+  (`SKIP_LANGUAGES`).
 - The hour-of-day chart counts commits I authored on the default branch of my own
   repositories, in Finnish time.

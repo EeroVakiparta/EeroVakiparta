@@ -23,6 +23,7 @@ EXCLUDE_REPOS = {"Leukailu"}  # a copy of the Rocket framework source, not my co
 # Left out of the hour-of-day chart only: repositories whose commits are made by a
 # scheduled job under my name, which would show the job's clock instead of mine.
 CLOCK_EXCLUDE = {"openclaw-config"}
+SKIP_LANGUAGES = {"TypeScript", "JavaScript", "HTML", "CSS", "SCSS"}
 TOP_LANGUAGES = 6
 LOCAL_TIME = ZoneInfo("Europe/Helsinki")
 WIDTH = 800
@@ -127,9 +128,11 @@ def fetch():
     days = fetch_calendar(years)
     repos = fetch_repos()
 
-    sizes = {}
+    sizes, language_repos = {}, 0
     for repo in repos:
-        for edge in repo["languages"]["edges"]:
+        edges = [e for e in repo["languages"]["edges"] if e["node"]["name"] not in SKIP_LANGUAGES]
+        language_repos += bool(edges)
+        for edge in edges:
             sizes[edge["node"]["name"]] = sizes.get(edge["node"]["name"], 0) + edge["size"]
 
     login = head["login"]
@@ -156,7 +159,7 @@ def fetch():
         "merged": merged,
         "activity": [(y, sum(n for day, n in days.items() if day.year == y)) for y in years],
         "languages": sizes,
-        "language_repos": sum(1 for r in repos if r["languages"]["edges"]),
+        "language_repos": language_repos,
         "by_weekday": by_weekday,
         "by_hour": fetch_commit_hours(login, head["id"], repos),
         "streak": best_streak,
@@ -224,8 +227,8 @@ def overview(d, t):
         (num(d["total"]), "contributions since %d" % d["first_year"]),
         (num(d["merged"]), "merged pull requests in other projects"),
     ], t)
-    out.append(text(0, 98, "Languages, all time", t["text"], 14, 600))
-    out.append(text(0, 117, "Share of code by size across %s of my repositories, private ones included."
+    out.append(text(0, 98, "Programming languages, all time", t["text"], 14, 600))
+    out.append(text(0, 117, "Share by code size among the languages shown, across %s of my repositories, private ones included."
                     % num(d["language_repos"]), t["sub"], 12))
 
     shares = language_shares(d["languages"])
@@ -241,7 +244,7 @@ def overview(d, t):
         out.append('<rect x="%d" y="%d" width="10" height="10" rx="2" fill="%s"/>' % (lx, ly - 9, colour))
         out.append('<text x="%d" y="%d" font-size="13" fill="%s">%s <tspan fill="%s">%s</tspan></text>' % (
             lx + 16, ly, t["text"], escape(name), t["sub"], "%.0f %%" % (share * 100)))
-    label = "Languages, all time: " + ", ".join("%s %.0f %%" % (n, s * 100) for n, s in shares)
+    label = "Programming languages, all time: " + ", ".join("%s %.0f %%" % (n, s * 100) for n, s in shares)
     return svg(210, label, out)
 
 
