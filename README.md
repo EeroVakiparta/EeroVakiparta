@@ -1,19 +1,24 @@
-- 👋 Hi, I’m @EeroVakiparta
-- 👀 I’m interested in ways people learn
-- 🌱 I’m currently learning Rust
-- 💞️ I’m looking to collaborate on anything.
-- 📫 How to reach me eero_vakiparta (a) hotmail.com
+## Eero Väkiparta
 
-<!---
-EeroVakiparta/EeroVakiparta is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Software engineer in Tampere, Finland. By day I work at Alma Media. On my own
+time I run Ankka3D, a small 3D-printing workshop, and write the software around it.
 
+### Things I build
 
-<a href="https://github.com/eerovakiparta/github-readme-stats">
-  <img align="top" src="https://github-readme-stats.vercel.app/api?username=eerovakiparta&hide=contribs&count_private=true&theme=dracula&show_icons=true&rank_icon=percentile" alt="Eero's GitHub Stats" />
-</a>
+- Phone and desktop tools for 3D printers
+- Small browser games
+- Self-hosted apps for home and family
+- Microcontroller gadgets, such as a horse feeder timer
+- Windows utilities for games
 
-<a href="https://github.com/eerovakiparta/github-readme-stats">
-  <img align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eerovakiparta&count_private=true&theme=dracula&show_icons=true&hide=css&layout=compact&card_width=270&langs_count=8" alt="Eero's Most Used GitHub Languages" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" width="800" alt="116 repositories, 42 of them public. Languages in the last 12 months: mostly TypeScript, then HTML and Python.">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" width="800" alt="Bar chart of GitHub contributions per year since 2018.">
+</picture>
+
+[LinkedIn](https://www.linkedin.com/in/eerovakiparta) · [ankka3d.fi](https://ankka3d.fi)
