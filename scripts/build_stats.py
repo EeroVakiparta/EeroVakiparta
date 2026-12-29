@@ -21,7 +21,7 @@ OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 
 
 # Repositories left out of the language share, e.g. ones that are mostly
 # copied-in library code. Names only, without the owner.
-EXCLUDE_REPOS = set()
+EXCLUDE_REPOS = {"Leukailu"}  # a copy of the Rocket framework source, not my code
 TOP_LANGUAGES = 6
 WIDTH = 800
 FONT = "system-ui, -apple-system, 'Segoe UI', sans-serif"
@@ -58,7 +58,6 @@ def graphql(query, **variables):
 
 def fetch():
     now = dt.datetime.now(dt.timezone.utc)
-    since = now - dt.timedelta(days=365)
     head = graphql("""{ viewer { login
         all: repositories(ownerAffiliations: OWNER) { totalCount }
         public: repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
@@ -76,12 +75,11 @@ def fetch():
         page = graphql("""query($cursor: String) { viewer {
             repositories(first: 100, after: $cursor, ownerAffiliations: OWNER, isFork: false) {
               pageInfo { hasNextPage endCursor }
-              nodes { name pushedAt
+              nodes { name
                 languages(first: 30, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } } } } } }""",
                        cursor=cursor)["viewer"]["repositories"]
         for repo in page["nodes"]:
-            pushed = repo["pushedAt"] and dt.datetime.fromisoformat(repo["pushedAt"].replace("Z", "+00:00"))
-            if not pushed or pushed < since or repo["name"] in EXCLUDE_REPOS:
+            if repo["name"] in EXCLUDE_REPOS:
                 continue
             if repo["languages"]["edges"]:
                 repo_count += 1
@@ -145,8 +143,8 @@ def overview(d, t):
         out.append(text(x, 30, value, t["text"], 28, 600))
         out.append(text(x, 52, label, t["sub"], 13))
 
-    out.append(text(0, 98, "Languages, last 12 months", t["text"], 14, 600))
-    out.append(text(0, 117, "Share of code by size in the %s repositories I pushed to, private ones included."
+    out.append(text(0, 98, "Languages, all time", t["text"], 14, 600))
+    out.append(text(0, 117, "Share of code by size across %s of my repositories, private ones included."
                     % num(d["language_repos"]), t["sub"], 12))
 
     shares = language_shares(d["languages"])
@@ -162,7 +160,7 @@ def overview(d, t):
         out.append('<rect x="%d" y="%d" width="10" height="10" rx="2" fill="%s"/>' % (lx, ly - 9, colour))
         out.append('<text x="%d" y="%d" font-size="13" fill="%s">%s <tspan fill="%s">%s</tspan></text>' % (
             lx + 16, ly, t["text"], escape(name), t["sub"], "%.0f %%" % (share * 100)))
-    label = "Languages in the last 12 months: " + ", ".join("%s %.0f %%" % (n, s * 100) for n, s in shares)
+    label = "Languages, all time: " + ", ".join("%s %.0f %%" % (n, s * 100) for n, s in shares)
     return svg(210, label, out)
 
 

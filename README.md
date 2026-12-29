@@ -13,7 +13,7 @@ time I run Ankka3D, a small 3D-printing workshop, and write the software around 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img src="assets/overview-light.svg" width="800" alt="116 repositories, 42 of them public. Languages in the last 12 months: mostly TypeScript, then HTML and Python.">
+  <img src="assets/overview-light.svg" width="800" alt="116 repositories, 42 of them public. Languages across all repositories: mostly TypeScript, then HTML and Python.">
 </picture>
 
 <picture>

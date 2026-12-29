@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" width="800" height="250" role="img" aria-label="Contributions per year: 2018: 38, 2019: 15, 2020: 336, 2021: 259, 2022: 66, 2023: 398, 2024: 290, 2025: 355, 2026: 8468" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" width="800" height="250" role="img" aria-label="Contributions per year: 2018: 38, 2019: 15, 2020: 336, 2021: 259, 2022: 66, 2023: 398, 2024: 290, 2025: 355, 2026: 8479" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
 <text x="0" y="18" fill="#efefef" font-size="14" font-weight="600" text-anchor="start">Contributions per year</text>
 <text x="0" y="37" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="start">Commits, pull requests, issues and reviews, private work included.</text>
 <text x="800" y="18" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="end">Updated 2026-12-29</text>
@@ -27,7 +27,7 @@
 <text x="666.7" y="209.0" fill="#efefef" font-size="12" font-weight="400" text-anchor="middle">355</text>
 <text x="666.7" y="241" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">2025</text>
 <path d="M731.6 222 V82.0 Q731.6 78.0 735.6 78.0 H775.6 Q779.6 78.0 779.6 82.0 V222 Z" fill="#338ced"/>
-<text x="755.6" y="71.0" fill="#efefef" font-size="12" font-weight="400" text-anchor="middle">8 468</text>
+<text x="755.6" y="71.0" fill="#efefef" font-size="12" font-weight="400" text-anchor="middle">8 479</text>
 <text x="755.6" y="241" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">2026</text>
 <line x1="0" x2="800" y1="222" y2="222" stroke="#474747" stroke-width="1"/>
 </svg>
