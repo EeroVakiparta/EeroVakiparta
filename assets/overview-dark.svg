@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" width="800" height="210" role="img" aria-label="Languages, all time: TypeScript 55 %, HTML 20 %, Python 9 %, JavaScript 7 %, Java 4 %, CSS 2 %, Other 3 %" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
 <text x="0" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">116</text>
 <text x="0" y="52" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">repositories, 42 of them public</text>
-<text x="270" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">8 482</text>
-<text x="270" y="52" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">contributions in the last 12 months</text>
-<text x="540" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">220</text>
-<text x="540" y="52" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">merged pull requests in other projects</text>
+<text x="267" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">10 242</text>
+<text x="267" y="52" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">contributions since 2018</text>
+<text x="533" y="30" fill="#efefef" font-size="28" font-weight="600" text-anchor="start">220</text>
+<text x="533" y="52" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">merged pull requests in other projects</text>
 <text x="0" y="98" fill="#efefef" font-size="14" font-weight="600" text-anchor="start">Languages, all time</text>
 <text x="0" y="117" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="start">Share of code by size across 90 of my repositories, private ones included.</text>
 <rect x="0.0" y="132" width="429.6" height="14" rx="3" fill="#338ced"/>

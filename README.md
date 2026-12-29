@@ -21,4 +21,9 @@ time I run Ankka3D, a small 3D-printing workshop, and write the software around 
   <img src="assets/activity-light.svg" width="800" alt="Bar chart of GitHub contributions per year since 2018.">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/habits-dark.svg">
+  <img src="assets/habits-light.svg" width="800" alt="Contributions by weekday and commits by hour of the day, with the longest streak and the busiest day.">
+</picture>
+
 [LinkedIn](https://www.linkedin.com/in/eerovakiparta) · [ankka3d.fi](https://ankka3d.fi)
